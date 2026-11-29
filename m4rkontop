@@ -66,6 +66,12 @@ AddCustomEmote("sit", 112866416808102)
 AddCustomEmote("kawai sit", 113578589119917)
 AddCustomEmote("TWICE I GOT YOU Part 1", 16215060261)
 AddCustomEmote("instrusive awkward wave", 85665834724929)
+AddCustomEmote("BEST-Wyw-My-Sweetie", 111787956256504)
+AddCustomEmote("Dorobo-Dance-V2", 89329919584939)
+AddCustomEmote("Sayo-Lang-Dance", 90060828560018)
+AddCustomEmote("curiously-cute-sitting-pose", 76261461321661)
+AddCustomEmote("cute-dancy-dance", 83917238288783)
+AddCustomEmote("Jabba-Switchway", 104940682593173)
 
 local function AddEmote(name: string, id: IntValue, price: IntValue?)
     if not (name and id) then
