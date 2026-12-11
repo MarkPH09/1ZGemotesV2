@@ -76,6 +76,7 @@ AddCustomEmote("Sturdy-Dance-Ice-Spice", 17746270218)
 AddCustomEmote("Baby-Queen-Face-Frame", 137186147543787)
 AddCustomEmote("Bumpin-Dance", 131026359126670)
 AddCustomEmote("Flippin-Cool-RIZZ", 80995783171075)
+AddCustomEmote("carry-me-cute-ask-for-carry-uppies", 91569386813348)
 
 local function AddEmote(name: string, id: IntValue, price: IntValue?)
     if not (name and id) then
